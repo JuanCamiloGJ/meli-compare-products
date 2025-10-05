@@ -1,0 +1,515 @@
+[
+  {
+    "id": "p1",
+    "nombre": "Laptop Lenovo IdeaPad 3",
+    "imagen": "https://example.com/lenovo-ideapad3.jpg",
+    "descripcion": "Laptop de 15'' con Ryzen 5 y 16GB RAM",
+    "precio": 2000000,
+    "calificacion": 4.5,
+    "marca": "Lenovo",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Ryzen 5 5500U",
+      "ram": "16GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p2",
+    "nombre": "Monitor Samsung 24''",
+    "imagen": "https://example.com/samsung-24.jpg",
+    "descripcion": "Monitor Full HD de 24 pulgadas con tecnología VA",
+    "precio": 800000,
+    "calificacion": 4.2,
+    "marca": "Samsung",
+    "categoria": "Monitores",
+    "especificaciones": {
+      "cpu": "N/A",
+      "ram": "N/A",
+      "almacenamiento": "N/A",
+      "tamaño": "24''"
+    }
+  },
+  {
+    "id": "p3",
+    "nombre": "Monitor LG 27''",
+    "imagen": "https://example.com/lg-27.jpg",
+    "descripcion": "Monitor 4K UHD de 27 pulgadas con HDR",
+    "precio": 950000,
+    "calificacion": 4.7,
+    "marca": "LG",
+    "categoria": "Monitores",
+    "especificaciones": {
+      "cpu": "N/A",
+      "ram": "N/A",
+      "almacenamiento": "N/A",
+      "tamaño": "27''"
+    }
+  },
+  {
+    "id": "p4",
+    "nombre": "Laptop HP Pavilion 15",
+    "imagen": "https://example.com/hp-pavilion15.jpg",
+    "descripcion": "Laptop de 15'' con Intel i5 y 8GB RAM",
+    "precio": 1800000,
+    "calificacion": 4.3,
+    "marca": "HP",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Intel i5 1135G7",
+      "ram": "8GB",
+      "almacenamiento": "256GB SSD"
+    }
+  },
+  {
+    "id": "p5",
+    "nombre": "Laptop Dell Inspiron 14",
+    "imagen": "https://example.com/dell-inspiron14.jpg",
+    "descripcion": "Laptop compacta de 14'' con Intel i7 y 16GB RAM",
+    "precio": 2500000,
+    "calificacion": 4.6,
+    "marca": "Dell",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Intel i7 1255U",
+      "ram": "16GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p6",
+    "nombre": "Laptop ASUS VivoBook 15",
+    "imagen": "https://example.com/asus-vivobook15.jpg",
+    "descripcion": "Laptop liviana con Ryzen 7 y 16GB RAM",
+    "precio": 2300000,
+    "calificacion": 4.4,
+    "marca": "ASUS",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Ryzen 7 5700U",
+      "ram": "16GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p7",
+    "nombre": "Mouse Logitech MX Master 3",
+    "imagen": "https://example.com/logitech-mxmaster3.jpg",
+    "descripcion": "Mouse ergonómico inalámbrico de alto rendimiento",
+    "precio": 420000,
+    "calificacion": 4.9,
+    "marca": "Logitech",
+    "categoria": "Accesorios",
+    "especificaciones": {
+      "dpi": "4000",
+      "conectividad": "Bluetooth/USB",
+      "bateria": "Recargable USB-C"
+    }
+  },
+  {
+    "id": "p8",
+    "nombre": "Teclado mecánico Redragon K552",
+    "imagen": "https://example.com/redragon-k552.jpg",
+    "descripcion": "Teclado mecánico retroiluminado compacto",
+    "precio": 280000,
+    "calificacion": 4.8,
+    "marca": "Redragon",
+    "categoria": "Accesorios",
+    "especificaciones": {
+      "switch": "Outemu Blue",
+      "iluminacion": "RGB",
+      "conexion": "USB"
+    }
+  },
+  {
+    "id": "p9",
+    "nombre": "Audífonos Sony WH-1000XM4",
+    "imagen": "https://example.com/sony-wh1000xm4.jpg",
+    "descripcion": "Audífonos con cancelación activa de ruido y Bluetooth",
+    "precio": 1500000,
+    "calificacion": 4.9,
+    "marca": "Sony",
+    "categoria": "Audio",
+    "especificaciones": {
+      "tipo": "Over-Ear",
+      "conexion": "Bluetooth 5.0",
+      "autonomia": "30 horas"
+    }
+  },
+  {
+    "id": "p10",
+    "nombre": "Smartwatch Samsung Galaxy Watch 5",
+    "imagen": "https://example.com/galaxy-watch5.jpg",
+    "descripcion": "Reloj inteligente con seguimiento de salud y GPS",
+    "precio": 1100000,
+    "calificacion": 4.6,
+    "marca": "Samsung",
+    "categoria": "Wearables",
+    "especificaciones": {
+      "pantalla": "1.4'' AMOLED",
+      "resistencia": "5ATM",
+      "bateria": "410mAh"
+    }
+  },
+  {
+    "id": "p11",
+    "nombre": "Tablet Apple iPad 10.2''",
+    "imagen": "https://example.com/apple-ipad10.jpg",
+    "descripcion": "Tablet con chip A14 Bionic y pantalla Retina",
+    "precio": 1900000,
+    "calificacion": 4.7,
+    "marca": "Apple",
+    "categoria": "Tablets",
+    "especificaciones": {
+      "cpu": "A14 Bionic",
+      "ram": "4GB",
+      "almacenamiento": "64GB"
+    }
+  },
+  {
+    "id": "p12",
+    "nombre": "Tablet Samsung Galaxy Tab S6 Lite",
+    "imagen": "https://example.com/galaxy-tabs6lite.jpg",
+    "descripcion": "Tablet con S-Pen incluido y pantalla de 10.4''",
+    "precio": 1200000,
+    "calificacion": 4.4,
+    "marca": "Samsung",
+    "categoria": "Tablets",
+    "especificaciones": {
+      "cpu": "Exynos 9611",
+      "ram": "4GB",
+      "almacenamiento": "128GB"
+    }
+  },
+  {
+    "id": "p13",
+    "nombre": "Disco Duro Externo Seagate 2TB",
+    "imagen": "https://example.com/seagate-2tb.jpg",
+    "descripcion": "Almacenamiento portátil USB 3.0 de alta velocidad",
+    "precio": 350000,
+    "calificacion": 4.7,
+    "marca": "Seagate",
+    "categoria": "Almacenamiento",
+    "especificaciones": {
+      "capacidad": "2TB",
+      "interfaz": "USB 3.0",
+      "velocidad": "120MB/s"
+    }
+  },
+  {
+    "id": "p14",
+    "nombre": "SSD Kingston NV2 1TB NVMe",
+    "imagen": "https://example.com/kingston-nv2.jpg",
+    "descripcion": "Unidad SSD NVMe PCIe 4.0 para alto rendimiento",
+    "precio": 400000,
+    "calificacion": 4.8,
+    "marca": "Kingston",
+    "categoria": "Almacenamiento",
+    "especificaciones": {
+      "tipo": "NVMe",
+      "capacidad": "1TB",
+      "velocidadLectura": "3500MB/s"
+    }
+  },
+  {
+    "id": "p15",
+    "nombre": "Impresora HP DeskJet 2720",
+    "imagen": "https://example.com/hp-deskjet2720.jpg",
+    "descripcion": "Impresora multifuncional con WiFi y escáner integrado",
+    "precio": 380000,
+    "calificacion": 4.2,
+    "marca": "HP",
+    "categoria": "Impresoras",
+    "especificaciones": {
+      "tipo": "Multifuncional",
+      "conexion": "WiFi",
+      "tinta": "HP 305"
+    }
+  },
+  {
+    "id": "p16",
+    "nombre": "Router TP-Link Archer C50",
+    "imagen": "https://example.com/tplink-c50.jpg",
+    "descripcion": "Router dual band con velocidad de hasta 1200 Mbps",
+    "precio": 220000,
+    "calificacion": 4.5,
+    "marca": "TP-Link",
+    "categoria": "Redes",
+    "especificaciones": {
+      "bandas": "2.4GHz y 5GHz",
+      "velocidad": "1200 Mbps",
+      "puertos": "4 LAN"
+    }
+  },
+  {
+    "id": "p17",
+    "nombre": "Smart TV LG 50'' UHD",
+    "imagen": "https://example.com/lg-uhd50.jpg",
+    "descripcion": "Televisor 4K UHD con inteligencia artificial ThinQ",
+    "precio": 2200000,
+    "calificacion": 4.6,
+    "marca": "LG",
+    "categoria": "Televisores",
+    "especificaciones": {
+      "resolucion": "4K UHD",
+      "tamaño": "50''",
+      "soporteHDR": "Sí"
+    }
+  },
+  {
+    "id": "p18",
+    "nombre": "Smart TV Samsung 55'' QLED",
+    "imagen": "https://example.com/samsung-qled55.jpg",
+    "descripcion": "Televisor QLED 4K con HDR10+ y control por voz",
+    "precio": 3200000,
+    "calificacion": 4.9,
+    "marca": "Samsung",
+    "categoria": "Televisores",
+    "especificaciones": {
+      "resolucion": "4K QLED",
+      "tamaño": "55''",
+      "soporteHDR": "HDR10+"
+    }
+  },
+  {
+    "id": "p19",
+    "nombre": "Laptop Acer Aspire 5",
+    "imagen": "https://example.com/acer-aspire5.jpg",
+    "descripcion": "Laptop con Ryzen 5 y pantalla Full HD de 15''",
+    "precio": 1950000,
+    "calificacion": 4.4,
+    "marca": "Acer",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Ryzen 5 5500U",
+      "ram": "8GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p20",
+    "nombre": "Monitor AOC 24B1XHS",
+    "imagen": "https://example.com/aoc-24b1xhs.jpg",
+    "descripcion": "Monitor IPS de 24'' con diseño sin bordes",
+    "precio": 720000,
+    "calificacion": 4.3,
+    "marca": "AOC",
+    "categoria": "Monitores",
+    "especificaciones": {
+      "tamaño": "24''",
+      "resolucion": "Full HD",
+      "panel": "IPS"
+    }
+  },
+  {
+    "id": "p21",
+    "nombre": "Silla Gamer Cougar Armor One",
+    "imagen": "https://example.com/cougar-armorone.jpg",
+    "descripcion": "Silla ergonómica reclinable con soporte lumbar",
+    "precio": 890000,
+    "calificacion": 4.7,
+    "marca": "Cougar",
+    "categoria": "Muebles",
+    "especificaciones": {
+      "material": "Cuero sintético",
+      "reclinacion": "180°",
+      "pesoMaximo": "120kg"
+    }
+  },
+  {
+    "id": "p22",
+    "nombre": "Cámara Logitech C920 HD Pro",
+    "imagen": "https://example.com/logitech-c920.jpg",
+    "descripcion": "Cámara web Full HD 1080p con micrófono estéreo",
+    "precio": 460000,
+    "calificacion": 4.8,
+    "marca": "Logitech",
+    "categoria": "Accesorios",
+    "especificaciones": {
+      "resolucion": "1080p",
+      "microfono": "Doble",
+      "conectividad": "USB"
+    }
+  },
+  {
+    "id": "p23",
+    "nombre": "Disco SSD Crucial MX500 500GB",
+    "imagen": "https://example.com/crucial-mx500.jpg",
+    "descripcion": "SSD SATA 3 de alto rendimiento y confiabilidad",
+    "precio": 280000,
+    "calificacion": 4.9,
+    "marca": "Crucial",
+    "categoria": "Almacenamiento",
+    "especificaciones": {
+      "tipo": "SATA 3",
+      "capacidad": "500GB",
+      "velocidadLectura": "560MB/s"
+    }
+  },
+  {
+    "id": "p24",
+    "nombre": "Auriculares HyperX Cloud II",
+    "imagen": "https://example.com/hyperx-cloud2.jpg",
+    "descripcion": "Auriculares gamer con sonido 7.1 y micrófono desmontable",
+    "precio": 600000,
+    "calificacion": 4.8,
+    "marca": "HyperX",
+    "categoria": "Audio",
+    "especificaciones": {
+      "tipo": "Over-Ear",
+      "conexion": "Jack 3.5mm/USB",
+      "sonido": "7.1 virtual"
+    }
+  },
+  {
+    "id": "p25",
+    "nombre": "Laptop Apple MacBook Air M2",
+    "imagen": "https://example.com/macbook-airm2.jpg",
+    "descripcion": "Laptop ultraligera con chip M2 y pantalla Retina",
+    "precio": 5700000,
+    "calificacion": 4.9,
+    "marca": "Apple",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Apple M2",
+      "ram": "8GB",
+      "almacenamiento": "256GB SSD"
+    }
+  },
+  {
+    "id": "p26",
+    "nombre": "Parlante JBL Flip 6",
+    "imagen": "https://example.com/jbl-flip6.jpg",
+    "descripcion": "Parlante Bluetooth resistente al agua con graves potentes",
+    "precio": 520000,
+    "calificacion": 4.7,
+    "marca": "JBL",
+    "categoria": "Audio",
+    "especificaciones": {
+      "conexion": "Bluetooth 5.1",
+      "autonomia": "12 horas",
+      "resistenciaAgua": "IP67"
+    }
+  },
+  {
+    "id": "p27",
+    "nombre": "Consola Nintendo Switch OLED",
+    "imagen": "https://example.com/nintendo-switch-oled.jpg",
+    "descripcion": "Consola híbrida con pantalla OLED de 7''",
+    "precio": 2000000,
+    "calificacion": 4.9,
+    "marca": "Nintendo",
+    "categoria": "Consolas",
+    "especificaciones": {
+      "pantalla": "7'' OLED",
+      "almacenamiento": "64GB",
+      "modo": "Portátil/TV"
+    }
+  },
+  {
+    "id": "p28",
+    "nombre": "Control Xbox Series X",
+    "imagen": "https://example.com/xbox-controller.jpg",
+    "descripcion": "Control inalámbrico con textura antideslizante",
+    "precio": 350000,
+    "calificacion": 4.6,
+    "marca": "Microsoft",
+    "categoria": "Accesorios",
+    "especificaciones": {
+      "conexion": "Bluetooth/USB-C",
+      "bateria": "AA",
+      "compatibilidad": "PC/Xbox"
+    }
+  },
+  {
+    "id": "p29",
+    "nombre": "Laptop MSI GF63 Thin",
+    "imagen": "https://example.com/msi-gf63.jpg",
+    "descripcion": "Laptop gamer con i5, GTX 1650 y 8GB RAM",
+    "precio": 3200000,
+    "calificacion": 4.5,
+    "marca": "MSI",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Intel i5 11400H",
+      "ram": "8GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p30",
+    "nombre": "Laptop HP Envy x360",
+    "imagen": "https://example.com/hp-envy-x360.jpg",
+    "descripcion": "Convertible 2 en 1 con pantalla táctil y Ryzen 7",
+    "precio": 3100000,
+    "calificacion": 4.7,
+    "marca": "HP",
+    "categoria": "Laptops",
+    "especificaciones": {
+      "cpu": "Ryzen 7 7730U",
+      "ram": "16GB",
+      "almacenamiento": "512GB SSD"
+    }
+  },
+  {
+    "id": "p31",
+    "nombre": "Monitor Dell UltraSharp 27''",
+    "imagen": "https://example.com/dell-ultrasharp27.jpg",
+    "descripcion": "Monitor QHD de 27'' con cobertura 99% sRGB",
+    "precio": 1400000,
+    "calificacion": 4.8,
+    "marca": "Dell",
+    "categoria": "Monitores",
+    "especificaciones": {
+      "tamaño": "27''",
+      "resolucion": "QHD",
+      "panel": "IPS"
+    }
+  },
+  {
+    "id": "p32",
+    "nombre": "Smartphone Samsung Galaxy S23",
+    "imagen": "https://example.com/galaxy-s23.jpg",
+    "descripcion": "Smartphone de gama alta con Snapdragon 8 Gen 2",
+    "precio": 4500000,
+    "calificacion": 4.9,
+    "marca": "Samsung",
+    "categoria": "Celulares",
+    "especificaciones": {
+      "pantalla": "6.1'' AMOLED",
+      "ram": "8GB",
+      "almacenamiento": "256GB"
+    }
+  },
+  {
+    "id": "p33",
+    "nombre": "Smartphone iPhone 14",
+    "imagen": "https://example.com/iphone14.jpg",
+    "descripcion": "iPhone 14 con chip A15 Bionic y cámara dual",
+    "precio": 5200000,
+    "calificacion": 4.8,
+    "marca": "Apple",
+    "categoria": "Celulares",
+    "especificaciones": {
+      "pantalla": "6.1'' OLED",
+      "ram": "6GB",
+      "almacenamiento": "128GB"
+    }
+  },
+  {
+    "id": "p34",
+    "nombre": "Smartphone Xiaomi Redmi Note 12",
+    "imagen": "https://example.com/redmi-note12.jpg",
+    "descripcion": "Teléfono con Snapdragon 4 Gen 1 y 8GB RAM",
+    "precio": 950000,
+    "calificacion": 4.5,
+    "marca": "Xiaomi",
+    "categoria": "Celulares",
+    "especificaciones": {
+      "pantalla": "6.6'' AMOLED",
+      "ram": "8GB",
+      "almacenamiento": "128GB"
+    }
+  }
+]
+
